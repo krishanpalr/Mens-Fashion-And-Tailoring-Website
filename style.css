@@ -5,7 +5,9 @@
 }
 #head{
         height: 50px;
+        margin-top: -10px;
 }
+
 .headbg{
     background-image:-moz-element("images.jpg");
 }
@@ -15,6 +17,7 @@
     padding: 0px 150px;
     letter-spacing: 2px;
     font-size: 40px;
+    
 }
 
 .photo{
@@ -102,6 +105,9 @@
     width: 150px;
     margin: -500px 0px 0px 1005px;
 }
+#pageshortcut{
+    margin: -70px 20px 20px 40%;
+}
 .para{
     padding: 0px 150px;
     color: bisque;
@@ -129,6 +135,14 @@
 .margin2{
         margin: -400px 0px 100px 60%; 
 
+}
+.back{
+    background: #f6f5f5;
+}
+.timage{
+    margin: 0px 1px 0px 0px;
+    width: 1500px;
+    height: 850px;
 }
 .divbg{
     background-color:rgb(255, 255, 232);
